@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مولد QR كود مجاني</title>
+    <script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.3/build/qrcode.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🧾 مولد QR كود مجاني</h1>
+            <p>أنشئ QR كود احترافي في ثواني</p>
+        </header>
+
+        <div class="qr-generator">
+            <div class="input-group">
+                <input type="text" id="qrInput" placeholder="أدخل الرابط أو النص هنا..." />
+                <select id="qrSize">
+                    <option value="200">200x200</option>
+                    <option value="300">300x300</option>
+                    <option value="400" selected>400x400</option>
+                    <option value="500">500x500</option>
+                </select>
+            </div>
+            
+            <div id="qrCode"></div>
+            
+            <div class="actions">
+                <button onclick="generateQR()">إنشاء QR كود</button>
+                <button onclick="downloadQR()">تحميل PNG</button>
+                <a id="downloadLink" style="display:none">تحميل SVG</a>
+            </div>
+        </div>
+
+        <footer>
+            <p>مولد QR كود مجاني - بدون تسجيل أو حدود</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
